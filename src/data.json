@@ -1,5 +1,14 @@
 [
   {
+    "title": "AI Gateway",
+    "desc": "AI Gateway adalah layanan terpusat yang menyatukan berbagai penyedia model AI dalam satu endpoint. Gateway ini meneruskan permintaan, mengelola API key, mencatat penggunaan token, dan menangani fallback antar provider secara otomatis. Backend ditulis dengan Rust agar latensi rendah dan konkurensi tinggi, sementara dashboard monitoring dibangun dengan React dan Vite.",
+    "url": "#",
+    "url_img": "ai-gateway",
+    "dev": "in progress",
+    "stack": ["rust", "react ts", "vite"],
+    "date": "2026"
+  },
+  {
     "title": "Dashboard Guru BK",
     "desc": "aplikasi digital yang dirancang untuk membantu Guru Bimbingan dan Konseling dalam mengelola, memantau, dan mendokumentasikan seluruh kegiatan layanan BK di sekolah secara lebih efektif, terstruktur, dan efisien.",
     "url": "#",
