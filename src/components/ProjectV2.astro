@@ -1,0 +1,74 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import aiGateway from "../assets/projects/ai-gateway.webp";
+import dbBk from "../assets/projects/db-bk.webp";
+import servmon from "../assets/projects/servmon.webp";
+import lpMaul from "../assets/projects/lp-maul-v1.webp";
+import type Data from "../data.json";
+
+interface Props {
+  data: typeof Data;
+}
+
+const { data } = Astro.props;
+const images: Record<string, ImageMetadata> = {
+  "ai-gateway": aiGateway,
+  "db-bk": dbBk,
+  servmon,
+  "lp-maul-v1": lpMaul,
+};
+---
+
+<section
+  id="project"
+  class="v2-section v2-index-section"
+  aria-labelledby="v2-project-title"
+>
+  <div class="v2-section-head">
+    <p class="v2-index">02</p>
+    <p class="v2-label">Daftar project</p>
+  </div>
+  <div class="v2-section-body">
+    <h2 id="v2-project-title" class="v2-title">
+      Project yang
+      <br />
+      <em>dibangun.</em>
+    </h2>
+    <div class="v2-index-list">
+      {data.map((item, index) => (
+        <article class="v2-index-row">
+          <p class="v2-index-num">{String(index + 1).padStart(2, "0")}</p>
+          <div class="v2-index-info">
+            <p class="v2-index-meta">
+              <span>{item.date}</span>
+              <span>{item.dev}</span>
+            </p>
+            <h3>{item.title}</h3>
+            <p class="v2-index-desc">{item.desc}</p>
+            <ul class="v2-index-stack">
+              {item.stack.map((stack) => (
+                <li>{stack}</li>
+              ))}
+            </ul>
+            {item.url !== "#" ? (
+              <a
+                class="v2-link"
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Demo ↗
+              </a>
+            ) : (
+              <span class="v2-index-placeholder">Sedang dikerjakan</span>
+            )}
+          </div>
+          <div class="v2-index-thumb">
+            <Image src={images[item.url_img]} alt={item.title} />
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

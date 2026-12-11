@@ -1,35 +1,35 @@
 [
   {
     "title": "AI Gateway",
-    "desc": "AI Gateway adalah layanan terpusat yang menyatukan berbagai penyedia model AI dalam satu endpoint. Gateway ini meneruskan permintaan, mengelola API key, mencatat penggunaan token, dan menangani fallback antar provider secara otomatis. Backend ditulis dengan Rust agar latensi rendah dan konkurensi tinggi, sementara dashboard monitoring dibangun dengan React dan Vite.",
+    "desc": "Layanan terpusat yang menyatukan beberapa penyedia model AI dalam satu endpoint. Permintaan diteruskan, API key dikelola, pemakaian token dicatat, dan fallback antar provider berjalan otomatis. Backend Rust menjaga latensi tetap rendah, sementara dashboard React dan Vite memantau lalu lintasnya.",
     "url": "#",
     "url_img": "ai-gateway",
-    "dev": "in progress",
+    "dev": "dalam pengerjaan",
     "stack": ["rust", "react ts", "vite"],
     "date": "2026"
   },
   {
     "title": "Dashboard Guru BK",
-    "desc": "aplikasi digital yang dirancang untuk membantu Guru Bimbingan dan Konseling dalam mengelola, memantau, dan mendokumentasikan seluruh kegiatan layanan BK di sekolah secara lebih efektif, terstruktur, dan efisien.",
+    "desc": "Ruang kerja digital untuk Guru Bimbingan dan Konseling. Layanan BK dikelola, kegiatan dipantau, dan dokumentasi sekolah disusun dalam satu alur yang terstruktur. Laravel, Inertia, dan React menjaga data tetap rapi dan mudah diakses.",
     "url": "#",
     "url_img": "db-bk",
-    "dev": "in progress",
+    "dev": "dalam pengerjaan",
     "stack": ["laravel", "inertia js", "react js"],
     "date": "2026"
   },
   {
     "title": "Live Server Monitoring",
-    "desc": "Live Server Monitoring Dashboard adalah aplikasi pemantauan kinerja server secara real-time berbasis antarmuka web modern dengan tema gelap (dark mode). Aplikasi ini memanfaatkan protokol komunikasi Server-Sent Events (SSE) untuk menyajikan statistik vital sistem secara presisi tanpa perlu menyegarkan (refresh) halaman web.",
+    "desc": "Dashboard pemantauan kinerja server secara real-time dengan antarmuka gelap. Metrik sistem dikirim lewat Server-Sent Events, jadi angka terus bergerak tanpa perlu refresh halaman. Backend Go, tampilan HTML dan Tailwind CSS.",
     "url": "https://health.maulana.my.id/",
     "url_img": "servmon",
-    "dev": "BE+FE",
+    "dev": "backend + frontend",
     "stack": ["Go", "html", "tailwind css"],
     "date": "2026"
   },
   {
-    "title": "Landing Page",
-    "desc": "Portofolio Muammar Maulana, Junior Full Stack Web Developer yang menguasai HTML, CSS, JavaScript, React, Node.js, dan MongoDB. Terbuka untuk peluang remote & freelance.",
-    "url": "https://maulana.my.id/",
+    "title": "Landing Page v1",
+    "desc": "Portofolio versi pertama dengan gaya brutalist: profil singkat, daftar project, dan kontak dalam satu halaman. Dibangun dengan Astro dan Tailwind CSS sebagai arsip arah visual awal.",
+    "url": "/v1",
     "url_img": "lp-maul-v1",
     "dev": "front-end",
     "stack": ["astro", "html", "tailwind css"],

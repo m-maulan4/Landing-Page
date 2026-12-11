@@ -1,0 +1,76 @@
+---
+import emailIcon from "../assets/email.svg";
+import githubIcon from "../assets/github.svg";
+import instagramIcon from "../assets/instagram.svg";
+---
+
+<nav class="v2-nav" aria-label="Navigasi utama">
+    <a class="v2-mark" href="/">MM<span>/</span>02</a>
+    <div class="v2-nav-links">
+      <a href="#project">Project</a>
+      <a href="#contact">Kontak</a>
+    </div>
+    <span class="v2-version">V2 / 2026</span>
+  </nav>
+
+  <section class="v2-hero" aria-labelledby="v2-title">
+    <div class="v2-hero-main">
+      <p class="v2-kicker">// bimbingan &amp; konseling x full-stack</p>
+      <h1 id="v2-title">Mendengar untuk <em>memahami</em>, membangun untuk menyelesaikan.</h1>
+      <p class="v2-intro">
+        Muammar Maulana, junior full-stack developer.
+        Laravel · React JS · Express JS.
+      </p>
+      <div class="v2-actions">
+        <a class="v2-link" href="#project">Karya saya <span aria-hidden="true">↘</span></a>
+        <a class="v2-link" href="#contact">Hubungi saya <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <dl class="v2-meta">
+      <div><dt>Status</dt><dd>Siap bekerja</dd></div>
+      <div><dt>Stack</dt><dd>Laravel · React JS · Express JS</dd></div>
+      <div><dt>Lokasi</dt><dd>Boyolali, ID</dd></div>
+      <div><dt>ID</dt><dd>Jr-webdev-01</dd></div>
+    </dl>
+  </section>
+
+  <section class="v2-section" aria-labelledby="v2-about-title">
+    <div class="v2-section-head">
+      <p class="v2-index">01</p>
+      <p class="v2-label">Tentang</p>
+    </div>
+    <div class="v2-section-body">
+      <h2 id="v2-about-title" class="v2-title">Mendengar dulu,<br /><em>baru membangun.</em></h2>
+      <p class="v2-lede">
+        Setiap project dimulai dari memahami kebutuhan, bukan menebak. Saya menyukai
+        kode yang rapi, interface yang jujur, dan solusi yang tidak berlebihan.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact" class="v2-section v2-contact" aria-labelledby="v2-contact-title">
+    <div class="v2-section-head">
+      <p class="v2-index">03</p>
+      <p class="v2-label">Kontak</p>
+    </div>
+    <div class="v2-section-body">
+      <h2 id="v2-contact-title" class="v2-title">Mari <em>terhubung.</em></h2>
+      <div class="v2-contact-list">
+        <a href="mailto:muammar676@gmail.com">
+          <span>Kirim pesan</span>
+          <span class="v2-contact-detail">muammar676@gmail.com</span>
+          <img src={emailIcon.src} alt="" class="v2-contact-icon" />
+        </a>
+        <a href="https://github.com/m-maulan4" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <span class="v2-contact-detail">m-maulan4 <span aria-hidden="true">↗</span></span>
+          <img src={githubIcon.src} alt="" class="v2-contact-icon" />
+        </a>
+        <a href="https://www.instagram.com/maulana69_" target="_blank" rel="noopener noreferrer">
+          <span>Instagram</span>
+          <span class="v2-contact-detail">@maulana69_ <span aria-hidden="true">↗</span></span>
+          <img src={instagramIcon.src} alt="" class="v2-contact-icon" />
+        </a>
+      </div>
+    </div>
+  </section>
